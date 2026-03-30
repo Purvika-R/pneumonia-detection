@@ -1,19 +1,9 @@
 
-## Youtube Link:- https://youtu.be/1wZpcPiwuXM
-
 
 # Flask Web-App Pneumonia Detection from Chest X-Ray Images CNN 
-A Flask **pneumonia detection** web application 
-
-[![](https://img.shields.io/badge/python-3.7%2C%203.5%2B-blue.svg)]()
-[![](https://img.shields.io/badge/Flask-1.1.0-brightgreen.svg)]()
-[![](https://img.shields.io/badge/Keras-2.3.1-red.svg)]()
-[![](https://img.shields.io/badge/Tensorflow-1.15.0-important.svg)]()
+This project is a web-based application that detects pneumonia from chest X-ray images using a deep learning model. Users can upload an image, and the system predicts whether the patient has pneumonia or not.
 
 
-## Setting up the Web-App Locally 
-
-1. Clone The Repository or Download Zip from  <https://github.com/YashShende/Pneumonia_Detection/archive/master.zip> & Extract it.
 
 2. Install Requirements  `pip install -r requirements.txt`
 
@@ -30,19 +20,17 @@ Dataset Link : https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia
            
 </pre>
 
-#### Model 
-<pre>
-In this Project i Trained my model on Google Colab and saved model in Models Folder.
-You can put your trained model inside the Models folder to get better results jusk 
-keep in mind the dimenssions of image feed to trained model if you want to take a 
-look how i trained my model check this link 
-</pre>
+- Python
+- TensorFlow / Keras
+- Flask
+- NumPy
+- Pillow
 
 
-
-## WebApp 
-#### Home Page 
-![Home Page ](static/pic1.jpg)
-
-#### Prediction
-![Home Page ](static/pic4.jpg)
+pneumonia-detection/
+│── models/
+│── static/
+│── templates/
+│── uploads/
+│── app.py
+│── requirements.txt
